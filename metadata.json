@@ -1,0 +1,5 @@
+{
+  "name": "Bulld CampusFlow",
+  "description": "A full-stack student productivity assistant that automatically detects deadlines, adds/updates events in Google Calendar, and provides a clean dashboard for students.",
+  "requestFramePermissions": []
+}
